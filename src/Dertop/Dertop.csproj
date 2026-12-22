@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ApplicationIcon>Dertop.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>Dertop</Product>
+    <AssemblyTitle>Dertop</AssemblyTitle>
+    <Description>Masaüstünü tek tuşla düzenler</Description>
+    <DebugType Condition="'$(Configuration)'=='Release'">none</DebugType>
+    <GenerateSupportedRuntime>true</GenerateSupportedRuntime>
+  </PropertyGroup>
+</Project>

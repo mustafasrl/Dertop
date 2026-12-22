@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+.vs/
+dist/
+
+# Internal notes and design drafts
+PROJE.md
+docs/tasarim/
