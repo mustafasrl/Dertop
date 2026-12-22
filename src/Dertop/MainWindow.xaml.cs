@@ -263,7 +263,9 @@ namespace Dertop
         private void OpenFolder(string category)
         {
             var folder = _done.Last(i => i.Category == category).Folder;
-            if (Directory.Exists(folder)) Process.Start("explorer.exe", $"\"{folder}\"");
+            // The full path: a file of the same name next to this app must not be started instead.
+            var explorer = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "explorer.exe");
+            if (Directory.Exists(folder)) Process.Start(explorer, $"\"{folder}\"");
         }
 
         private void ShowError(string text, Exception e, bool offerUndo)
